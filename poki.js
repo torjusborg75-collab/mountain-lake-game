@@ -1,7 +1,7 @@
 // Optional Poki integration for the hosted build and Inspector.
 window.MountainPoki = (() => {
   "use strict";
-  const enabled = location.protocol !== "file:" || window.MOUNTAIN_LAKE_POKI === true ||
+  const enabled = window.MOUNTAIN_LAKE_POKI === true ||
     /(^|\.)(poki\.com|poki-gdn\.com|poki\.dev)$/i.test(location.hostname) ||
     new URLSearchParams(location.search).get("poki") === "1";
   let sdk, loaded = false, reportedLoad = false, playing = false, reportedPlay = false, ad = false;
